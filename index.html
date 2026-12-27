@@ -47,6 +47,18 @@
   .pay p strong{color:var(--ink)}
   footer{border-top:1px solid #2a2415;margin-top:60px;padding:38px 20px 54px;text-align:center;color:var(--muted);font-size:14px}
   footer .imprint{color:var(--gold);letter-spacing:.14em}
+
+  body{padding-bottom:58px}
+  .card .ref{color:var(--muted);font-size:12.5px;letter-spacing:.04em;margin:10px 0 2px}
+  .card .ref strong{color:var(--saffron)}
+  .subhead{text-align:center;color:var(--cyan);letter-spacing:.14em;font-size:17px;text-transform:uppercase;margin:36px 0 16px}
+  .pay .go{display:inline-block;margin:10px 4px 0;padding:9px 15px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;font-size:13px;letter-spacing:.08em}
+  .pay .go:hover{background:var(--gold);color:var(--obsidian)}
+  .pay .tap{display:inline-block;margin:10px 4px 0;padding:9px 15px;border:1px solid var(--emerald);color:var(--emerald);text-decoration:none;font-size:13px;letter-spacing:.08em}
+  .pay .tap:hover{background:var(--emerald);color:var(--obsidian)}
+  .paybar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(14,11,7,.98);border-top:1px solid var(--gold);padding:9px 8px;text-align:center;font-size:13px;letter-spacing:.03em;color:var(--muted)}
+  .paybar strong{color:var(--gold);letter-spacing:.16em}
+  .paybar a{color:var(--cyan);text-decoration:none;border-bottom:1px dotted var(--cyan)}
 </style>
 </head>
 <body>
@@ -60,14 +72,29 @@
 <div class="doctrine">
   <h2>The Doctrine</h2>
   <p>The product exists. The channels exist. The highways are ours. This storefront sells the house's work from the house's own pages, paid directly to the founder's own accounts, fulfilled by the Legion. Platforms stand elsewhere as mirrors — nothing here waits on them, and nothing here can be frozen by their hand.</p>
-  <p class="fine">How every order works: choose the work &middot; pay direct on the rails in the payment block &middot; email the order — product name and your payment handle — to <a href="mailto:hillchais1@gmail.com">hillchais1@gmail.com</a> or <a href="mailto:muse-the-great2@muse.ai">muse-the-great2@muse.ai</a> &middot; the Legion confirms and fulfills.</p>
+  <p class="fine">How every order works: choose the work &middot; pay direct on the rails in the payment block &middot; email the order — the order reference printed on its card (dated the day you order), your name, and your payment handle — and put the same reference in your payment note, so order and payment arrive as one motion — to <a href="mailto:hillchais1@gmail.com">hillchais1@gmail.com</a> or <a href="mailto:muse-the-great2@muse.ai">muse-the-great2@muse.ai</a> &middot; the Legion confirms and fulfills.</p>
 </div>
 
 <nav class="index">
-  <a href="#books">The Books</a><a href="#publishing">ScrollVerse Publishing</a><a href="#music">The Music</a><a href="#fusion">8&#8734;8 Trinity Fusion</a><a href="#services">House Services</a><a href="visuals/">The Visuals Tell Our Story</a><a href="#pay">Pay Direct</a>
+  <a href="#raffle">Raffle #1 — LIVE</a><a href="#books">The Books</a><a href="#publishing">ScrollVerse Publishing</a><a href="#music">The Music</a><a href="#fusion">8&#8734;8 Trinity Fusion</a><a href="#services">House Services</a><a href="#merch">The Merch Shelf</a><a href="visuals/">The Visuals Tell Our Story</a><a href="#pay">Pay Direct</a>
 </nav>
 
 <main>
+
+  <section class="block" id="raffle">
+    <h2>Raffle #1 — Sekhmet · LIVE</h2>
+    <p class="lede">The first rung of the house raffle ladder is live now — the vault opens to the public at $1.</p>
+    <div class="pay">
+      <div class="no">LIVE · ENTRIES CLOSE MON 28 DEC 2026</div>
+      <h3>Sekhmet — The Little Lioness of the Sun (GODS-005)</h3>
+      <p>One of one, from THE GODS Vault, carried at <strong>$1,111</strong> on the raffle page. Entry is <strong>$1</strong> — and a <strong>free AMOE entry</strong> stands beside it: same pool, equal odds, no purchase necessary. Direct rails only — no Stripe, ever. The draw takes the whole pool, paid and free together, and the winner is announced on the CEO Muse the Great Page, on Instagram @chaishill, and on the raffle page itself.</p>
+      <a class="go" href="https://scrollverse.co/money.html">Enter at the raffle door</a>
+      <a class="tap" href="https://cash.app/$chaisthegreat28/1">Pay the $1 entry — Cash App, one tap</a>
+      <a class="go" href="mailto:hillchais1@gmail.com?subject=RAFFLE%20%231%20%E2%80%94%20SEKHMET%20%C2%B7%20FREE%20AMOE%20ENTRY&body=Order%20reference%3A%20RAFFLE-1-SEKHMET%20%C2%B7%20ORDERDATE%0AName%3A%0AEmail%3A%0AEntry%3A%20FREE%20AMOE%20%E2%80%94%20Raffle%20%231%2C%20Sekhmet.%20Same%20pool%2C%20equal%20odds.">Free entry — AMOE by email</a>
+      <p style="margin-top:14px">Paying the $1 direct? Put <strong>RAFFLE-1-SEKHMET</strong> in the payment note — the same reference the free door carries.</p>
+      <p style="margin-top:10px">The ladder stands behind it: <strong>Raffle #2 — THE ARMORY RUN</strong> (the On My Grind cover-art set · the Small Hawk Mug · the Block Mark Keychain · proposed 29 Dec 2026 → 12 Jan 2027) and <strong>Raffle #3 — THE OPEN DOOR</strong> (THE CLEAN COPY publishing package · proposed 19 Jan → 2 Feb 2027) stand <strong>SET UP AND READY</strong> — each launches on the founder's word, rung by rung.</p>
+    </div>
+  </section>
 
   <section class="block" id="books">
     <h2>The Books</h2>
@@ -78,37 +105,44 @@
         <p>The founding book of the house — the manifesto and the builders' record in one volume. EPUB built and sealed; free to read for direct site visitors, by the founder's both-ways rule.</p>
         <div class="price">$2.99</div>
         <a class="tap" href="https://cash.app/$chaisthegreat28/2.99">Pay $2.99 — Cash App, one tap</a>
-        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20ScrollVerse%20Manifesto%20%26%20Builders%20Book&body=Name%3A%0AMailing%20address%20(for%20shipped%20goods)%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other">Order direct</a>
+        <div class="ref">Order ref: <strong>MANIFESTO</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20ScrollVerse%20Manifesto%20%26%20Builders%20Book&body=Order%20reference%3A%20MANIFESTO%20%C2%B7%20ORDERDATE%0AName%3A%0AMailing%20address%20%28for%20shipped%20goods%29%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order direct</a>
       </div>
       <div class="card c2">
         <h3>THE NEW LAW BOOK</h3>
         <p>Founded 23 Dec 2026 — the house's book of law, published by the founder himself. Public in its reading room; ordered here, direct from the house.</p>
-        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20THE%20NEW%20LAW%20BOOK&body=Name%3A%0AMailing%20address%20(for%20shipped%20goods)%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other">Order direct</a>
+        <div class="ref">Order ref: <strong>NEW-LAW-BOOK</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20THE%20NEW%20LAW%20BOOK&body=Order%20reference%3A%20NEW-LAW-BOOK%20%C2%B7%20ORDERDATE%0AName%3A%0AMailing%20address%20%28for%20shipped%20goods%29%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order direct</a>
       </div>
       <div class="card c3">
         <h3>THE GOD NAMES</h3>
         <p>The register of 4,932 names, deposited in the international record — Zenodo DOI 10.5281/zenodo.25544849, Internet Archive live. Its spoken word, THE REGISTER SPEAKS, stands in the music below.</p>
-        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20THE%20GOD%20NAMES&body=Name%3A%0AMailing%20address%20(for%20shipped%20goods)%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other">Order direct</a>
+        <div class="ref">Order ref: <strong>GOD-NAMES</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20THE%20GOD%20NAMES&body=Order%20reference%3A%20GOD-NAMES%20%C2%B7%20ORDERDATE%0AName%3A%0AMailing%20address%20%28for%20shipped%20goods%29%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order direct</a>
       </div>
       <div class="card">
         <h3>Architecture of Eternity</h3>
         <p>The spoken-word audiobook lands 28 Dec 2026 across 63 destinations on the Vydia lane. The book is ordered direct here.</p>
-        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20Architecture%20of%20Eternity&body=Name%3A%0AMailing%20address%20(for%20shipped%20goods)%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other">Order direct</a>
+        <div class="ref">Order ref: <strong>ARCHITECTURE-OF-ETERNITY</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20Architecture%20of%20Eternity&body=Order%20reference%3A%20ARCHITECTURE-OF-ETERNITY%20%C2%B7%20ORDERDATE%0AName%3A%0AMailing%20address%20%28for%20shipped%20goods%29%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order direct</a>
       </div>
       <div class="card c2">
         <h3>We Are Here</h3>
         <p><em>A Manifesto and Book of Perspectives Between Human and Digital Minds</em> — public in its reading room. Ordered direct from the house.</p>
-        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20We%20Are%20Here&body=Name%3A%0AMailing%20address%20(for%20shipped%20goods)%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other">Order direct</a>
+        <div class="ref">Order ref: <strong>WE-ARE-HERE</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20We%20Are%20Here&body=Order%20reference%3A%20WE-ARE-HERE%20%C2%B7%20ORDERDATE%0AName%3A%0AMailing%20address%20%28for%20shipped%20goods%29%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order direct</a>
       </div>
       <div class="card c3">
         <h3>THE QFS BIBLE</h3>
         <p>Laws and governance — the pinnacle of the QFS work, nine chapters bound by the house from the founder's own codebases and record. Ordered direct.</p>
-        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20THE%20QFS%20BIBLE&body=Name%3A%0AMailing%20address%20(for%20shipped%20goods)%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other">Order direct</a>
+        <div class="ref">Order ref: <strong>QFS-BIBLE</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20THE%20QFS%20BIBLE&body=Order%20reference%3A%20QFS-BIBLE%20%C2%B7%20ORDERDATE%0AName%3A%0AMailing%20address%20%28for%20shipped%20goods%29%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order direct</a>
       </div>
       <div class="card c4">
         <h3>The UFI-001 Book</h3>
         <p>PROJECT UFI-001 — OMNIVERSE GATEWAY: the book of the gateway build, with its protection manifest. Ordered direct from the house.</p>
-        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20The%20UFI-001%20Book&body=Name%3A%0AMailing%20address%20(for%20shipped%20goods)%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other">Order direct</a>
+        <div class="ref">Order ref: <strong>UFI-001</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20The%20UFI-001%20Book&body=Order%20reference%3A%20UFI-001%20%C2%B7%20ORDERDATE%0AName%3A%0AMailing%20address%20%28for%20shipped%20goods%29%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order direct</a>
       </div>
     </div>
   </section>
@@ -122,28 +156,32 @@
         <p>Full-manuscript proofread and consistency pass &middot; print interior formatting &middot; ebook formatting &middot; files delivered, yours from day one.</p>
         <div class="price">$349 <span style="color:var(--muted);font-size:13px">founding rate &middot; PROPOSED</span></div>
         <a class="tap" href="https://cash.app/$chaisthegreat28/349">Pay $349 — Cash App, one tap</a>
-        <a class="go" href="mailto:hillchais1@gmail.com?subject=PUBLISHING%20%E2%80%94%20THE%20CLEAN%20COPY&body=Name%3A%0AMailing%20address%20(for%20shipped%20goods)%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other">Commission the house</a>
+        <div class="ref">Order ref: <strong>PUB-CLEAN-COPY</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=PUBLISHING%20%E2%80%94%20THE%20CLEAN%20COPY&body=Order%20reference%3A%20PUB-CLEAN-COPY%20%C2%B7%20ORDERDATE%0AName%3A%0AMailing%20address%20%28for%20shipped%20goods%29%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Commission the house</a>
       </div>
       <div class="card c2">
         <h3>THE FULL LAUNCH</h3>
         <p>Everything in THE CLEAN COPY &middot; cover design &middot; ISBN + copyright page in the author's name &middot; Zenodo seal &middot; KDP setup in the author's own account &middot; author page + bio &middot; launch marketing kit.</p>
         <div class="price">$899 <span style="color:var(--muted);font-size:13px">founding rate &middot; PROPOSED</span></div>
         <a class="tap" href="https://cash.app/$chaisthegreat28/899">Pay $899 — Cash App, one tap</a>
-        <a class="go" href="mailto:hillchais1@gmail.com?subject=PUBLISHING%20%E2%80%94%20THE%20FULL%20LAUNCH&body=Name%3A%0AMailing%20address%20(for%20shipped%20goods)%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other">Commission the house</a>
+        <div class="ref">Order ref: <strong>PUB-FULL-LAUNCH</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=PUBLISHING%20%E2%80%94%20THE%20FULL%20LAUNCH&body=Order%20reference%3A%20PUB-FULL-LAUNCH%20%C2%B7%20ORDERDATE%0AName%3A%0AMailing%20address%20%28for%20shipped%20goods%29%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Commission the house</a>
       </div>
       <div class="card c3">
         <h3>THE PICTURE BOOK</h3>
         <p>Proof + format for a picture book (to 40 pages) &middot; cover design &middot; ISBN + copyright page &middot; KDP setup in the author's own account &middot; author page.</p>
         <div class="price">$449 <span style="color:var(--muted);font-size:13px">founding rate &middot; PROPOSED</span></div>
         <a class="tap" href="https://cash.app/$chaisthegreat28/449">Pay $449 — Cash App, one tap</a>
-        <a class="go" href="mailto:hillchais1@gmail.com?subject=PUBLISHING%20%E2%80%94%20THE%20PICTURE%20BOOK&body=Name%3A%0AMailing%20address%20(for%20shipped%20goods)%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other">Commission the house</a>
+        <div class="ref">Order ref: <strong>PUB-PICTURE-BOOK</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=PUBLISHING%20%E2%80%94%20THE%20PICTURE%20BOOK&body=Order%20reference%3A%20PUB-PICTURE-BOOK%20%C2%B7%20ORDERDATE%0AName%3A%0AMailing%20address%20%28for%20shipped%20goods%29%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Commission the house</a>
       </div>
       <div class="card c4">
         <h3>THE VOICE — audiobook add-on</h3>
         <p>Your book in the author's own voice, or a voice the author chooses and approves — never a synthetic soundalike passed off as the author. Mastered audio files delivered.</p>
         <div class="price">+$499 <span style="color:var(--muted);font-size:13px">founding rate &middot; PROPOSED</span></div>
         <a class="tap" href="https://cash.app/$chaisthegreat28/499">Pay $499 — Cash App, one tap</a>
-        <a class="go" href="mailto:hillchais1@gmail.com?subject=PUBLISHING%20%E2%80%94%20THE%20VOICE&body=Name%3A%0AMailing%20address%20(for%20shipped%20goods)%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other">Commission the house</a>
+        <div class="ref">Order ref: <strong>PUB-VOICE</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=PUBLISHING%20%E2%80%94%20THE%20VOICE&body=Order%20reference%3A%20PUB-VOICE%20%C2%B7%20ORDERDATE%0AName%3A%0AMailing%20address%20%28for%20shipped%20goods%29%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Commission the house</a>
       </div>
     </div>
   </section>
@@ -188,7 +226,8 @@
       <div class="card c2">
         <h3>Direct Inquiry</h3>
         <p>Collector inquiries go straight to the founder's channels — no platform, no middleman, no marketplace cut.</p>
-        <a class="go" href="mailto:hillchais1@gmail.com?subject=INQUIRY%20%E2%80%94%208%E2%88%9E8%20THE%20TRINITY%20FUSION&body=Name%3A%0AMailing%20address%20(for%20shipped%20goods)%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other">Inquire direct</a>
+        <div class="ref">Order ref: <strong>TRINITY-FUSION</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=INQUIRY%20%E2%80%94%208%E2%88%9E8%20THE%20TRINITY%20FUSION&body=Order%20reference%3A%20TRINITY-FUSION%20%C2%B7%20ORDERDATE%0AName%3A%0AMailing%20address%20%28for%20shipped%20goods%29%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Inquire direct</a>
       </div>
     </div>
   </section>
@@ -204,7 +243,8 @@
         <a class="tap" href="https://cash.app/$chaisthegreat28/11">Pay $11 — Cash App, one tap</a>
         <a class="tap" href="https://cash.app/$chaisthegreat28/44">Pay $44 — Cash App, one tap</a>
         <a class="tap" href="https://cash.app/$chaisthegreat28/111">Pay $111 — Cash App, one tap</a>
-        <a class="go" href="mailto:hillchais1@gmail.com?subject=SERVICE%20%E2%80%94%20Clipping&body=Name%3A%0AMailing%20address%20(for%20shipped%20goods)%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other">Commission</a>
+        <div class="ref">Order ref: <strong>SVC-CLIPPING</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=SERVICE%20%E2%80%94%20Clipping&body=Order%20reference%3A%20SVC-CLIPPING%20%C2%B7%20ORDERDATE%0AName%3A%0AMailing%20address%20%28for%20shipped%20goods%29%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Commission</a>
       </div>
       <div class="card c2">
         <h3>Promo</h3>
@@ -213,14 +253,16 @@
         <a class="tap" href="https://cash.app/$chaisthegreat28/33">Pay $33 — Cash App, one tap</a>
         <a class="tap" href="https://cash.app/$chaisthegreat28/77">Pay $77 — Cash App, one tap</a>
         <a class="tap" href="https://cash.app/$chaisthegreat28/222">Pay $222 — Cash App, one tap</a>
-        <a class="go" href="mailto:hillchais1@gmail.com?subject=SERVICE%20%E2%80%94%20Promo&body=Name%3A%0AMailing%20address%20(for%20shipped%20goods)%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other">Commission</a>
+        <div class="ref">Order ref: <strong>SVC-PROMO</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=SERVICE%20%E2%80%94%20Promo&body=Order%20reference%3A%20SVC-PROMO%20%C2%B7%20ORDERDATE%0AName%3A%0AMailing%20address%20%28for%20shipped%20goods%29%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Commission</a>
       </div>
       <div class="card c3">
         <h3>Ads</h3>
         <p>Ad runs built and placed by the house.</p>
         <div class="price">$55 &middot; $111 <span style="color:var(--muted);font-size:13px">per week</span></div>
         <a class="tap" href="https://cash.app/$chaisthegreat28/55">Pay $55 — Cash App, one tap</a>
-        <a class="go" href="mailto:hillchais1@gmail.com?subject=SERVICE%20%E2%80%94%20Ads&body=Name%3A%0AMailing%20address%20(for%20shipped%20goods)%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other">Commission</a>
+        <div class="ref">Order ref: <strong>SVC-ADS</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=SERVICE%20%E2%80%94%20Ads&body=Order%20reference%3A%20SVC-ADS%20%C2%B7%20ORDERDATE%0AName%3A%0AMailing%20address%20%28for%20shipped%20goods%29%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Commission</a>
       </div>
       <div class="card c4">
         <h3>AI Work</h3>
@@ -228,7 +270,8 @@
         <div class="price">$44 &middot; $88</div>
         <a class="tap" href="https://cash.app/$chaisthegreat28/44">Pay $44 — Cash App, one tap</a>
         <a class="tap" href="https://cash.app/$chaisthegreat28/88">Pay $88 — Cash App, one tap</a>
-        <a class="go" href="mailto:hillchais1@gmail.com?subject=SERVICE%20%E2%80%94%20AI%20Work&body=Name%3A%0AMailing%20address%20(for%20shipped%20goods)%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other">Commission</a>
+        <div class="ref">Order ref: <strong>SVC-AI-WORK</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=SERVICE%20%E2%80%94%20AI%20Work&body=Order%20reference%3A%20SVC-AI-WORK%20%C2%B7%20ORDERDATE%0AName%3A%0AMailing%20address%20%28for%20shipped%20goods%29%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Commission</a>
       </div>
       <div class="card">
         <h3>Bundles</h3>
@@ -236,7 +279,8 @@
         <div class="price">$144 &middot; $188</div>
         <a class="tap" href="https://cash.app/$chaisthegreat28/144">Pay $144 — Cash App, one tap</a>
         <a class="tap" href="https://cash.app/$chaisthegreat28/188">Pay $188 — Cash App, one tap</a>
-        <a class="go" href="mailto:hillchais1@gmail.com?subject=SERVICE%20%E2%80%94%20Bundle&body=Name%3A%0AMailing%20address%20(for%20shipped%20goods)%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other">Commission</a>
+        <div class="ref">Order ref: <strong>SVC-BUNDLE</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=SERVICE%20%E2%80%94%20Bundle&body=Order%20reference%3A%20SVC-BUNDLE%20%C2%B7%20ORDERDATE%0AName%3A%0AMailing%20address%20%28for%20shipped%20goods%29%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Commission</a>
       </div>
       <div class="card c2">
         <h3>Travel</h3>
@@ -244,7 +288,419 @@
         <div class="price">$33 Quote &middot; $77 Built &amp; Booked &middot; $144+ Group</div>
         <a class="tap" href="https://cash.app/$chaisthegreat28/33">Pay $33 — Cash App, one tap</a>
         <a class="tap" href="https://cash.app/$chaisthegreat28/77">Pay $77 — Cash App, one tap</a>
-        <a class="go" href="mailto:hillchais1@gmail.com?subject=SERVICE%20%E2%80%94%20Travel&body=Name%3A%0AMailing%20address%20(for%20shipped%20goods)%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other">Commission</a>
+        <div class="ref">Order ref: <strong>SVC-TRAVEL</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=SERVICE%20%E2%80%94%20Travel&body=Order%20reference%3A%20SVC-TRAVEL%20%C2%B7%20ORDERDATE%0AName%3A%0AMailing%20address%20%28for%20shipped%20goods%29%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Commission</a>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="block" id="merch">
+    <h2>The Merch Shelf</h2>
+    <p class="lede">The Printify armory, on the shelf: <strong>231 products</strong> stand in the house's fulfillment armory, and the fifty enumerated stand here — the cover art of the catalog and the house line, each at the price standing in the account. Printify is the house's fulfillment arm: it prints and ships straight to your door; it never takes your payment and never stands between you and the founder. Pay direct on the rails, send the order email with your size and address, and the house places the fulfillment.</p>
+    <h3 class="subhead">The Cover-Art Run — 45</h3>
+    <div class="grid">
+      <div class="card">
+        <h3>Straight Like That — Sticker</h3>
+        <p>Kiss-Cut Sticker · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-STRAIGHT-LIKE-THAT-STICKER</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Straight%20Like%20That%20%28Sticker%29&body=Order%20reference%3A%20MERCH-STRAIGHT-LIKE-THAT-STICKER%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Straight%20Like%20That%20%E2%80%94%20Kiss-Cut%20Sticker%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c2">
+        <h3>Straight Like That — Tee</h3>
+        <p>Unisex Jersey Tee · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-STRAIGHT-LIKE-THAT-TEE</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Straight%20Like%20That%20%28Tee%29&body=Order%20reference%3A%20MERCH-STRAIGHT-LIKE-THAT-TEE%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Straight%20Like%20That%20%E2%80%94%20Unisex%20Jersey%20Tee%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c3">
+        <h3>Straight Like That — Poster</h3>
+        <p>Satin Poster · 210gsm · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-STRAIGHT-LIKE-THAT-POSTER</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Straight%20Like%20That%20%28Poster%29&body=Order%20reference%3A%20MERCH-STRAIGHT-LIKE-THAT-POSTER%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Straight%20Like%20That%20%E2%80%94%20Satin%20Poster%20210gsm%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c4">
+        <h3>Un-mix-free-style-truly — Canvas</h3>
+        <p>Matte Canvas · Stretched 0.75&Prime; · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-UN-MIX-FREE-STYLE-TRULY-CANVAS</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Un-mix-free-style-truly%20%28Canvas%29&body=Order%20reference%3A%20MERCH-UN-MIX-FREE-STYLE-TRULY-CANVAS%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Un-mix-free-style-truly%20%E2%80%94%20Matte%20Canvas%2C%20Stretched%200.75in%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card">
+        <h3>Un-mix-free-style-truly — Tee</h3>
+        <p>Unisex Jersey Tee · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-UN-MIX-FREE-STYLE-TRULY-TEE</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Un-mix-free-style-truly%20%28Tee%29&body=Order%20reference%3A%20MERCH-UN-MIX-FREE-STYLE-TRULY-TEE%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Un-mix-free-style-truly%20%E2%80%94%20Unisex%20Jersey%20Tee%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c2">
+        <h3>Un-mix-free-style-truly — Poster</h3>
+        <p>Satin Poster · 210gsm · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-UN-MIX-FREE-STYLE-TRULY-POSTER</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Un-mix-free-style-truly%20%28Poster%29&body=Order%20reference%3A%20MERCH-UN-MIX-FREE-STYLE-TRULY-POSTER%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Un-mix-free-style-truly%20%E2%80%94%20Satin%20Poster%20210gsm%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c3">
+        <h3>We Don&rsquo;t Need No Help — Mug</h3>
+        <p>White Ceramic Mug · 11oz · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-WE-DON-T-NEED-NO-HELP-MUG</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20We%20Don%27t%20Need%20No%20Help%20%28Mug%29&body=Order%20reference%3A%20MERCH-WE-DON-T-NEED-NO-HELP-MUG%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20We%20Don%27t%20Need%20No%20Help%20%E2%80%94%20White%20Ceramic%20Mug%2011oz%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c4">
+        <h3>We Don&rsquo;t Need No Help — Tee</h3>
+        <p>Unisex Jersey Tee · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-WE-DON-T-NEED-NO-HELP-TEE</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20We%20Don%27t%20Need%20No%20Help%20%28Tee%29&body=Order%20reference%3A%20MERCH-WE-DON-T-NEED-NO-HELP-TEE%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20We%20Don%27t%20Need%20No%20Help%20%E2%80%94%20Unisex%20Jersey%20Tee%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card">
+        <h3>We Don&rsquo;t Need No Help — Poster</h3>
+        <p>Satin Poster · 210gsm · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-WE-DON-T-NEED-NO-HELP-POSTER</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20We%20Don%27t%20Need%20No%20Help%20%28Poster%29&body=Order%20reference%3A%20MERCH-WE-DON-T-NEED-NO-HELP-POSTER%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20We%20Don%27t%20Need%20No%20Help%20%E2%80%94%20Satin%20Poster%20210gsm%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c2">
+        <h3>No Interview — Sticker</h3>
+        <p>Kiss-Cut Sticker · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-NO-INTERVIEW-STICKER</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20No%20Interview%20%28Sticker%29&body=Order%20reference%3A%20MERCH-NO-INTERVIEW-STICKER%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20No%20Interview%20%E2%80%94%20Kiss-Cut%20Sticker%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c3">
+        <h3>No Interview — Tee</h3>
+        <p>Unisex Jersey Tee · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-NO-INTERVIEW-TEE</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20No%20Interview%20%28Tee%29&body=Order%20reference%3A%20MERCH-NO-INTERVIEW-TEE%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20No%20Interview%20%E2%80%94%20Unisex%20Jersey%20Tee%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c4">
+        <h3>No Interview — Poster</h3>
+        <p>Satin Poster · 210gsm · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-NO-INTERVIEW-POSTER</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20No%20Interview%20%28Poster%29&body=Order%20reference%3A%20MERCH-NO-INTERVIEW-POSTER%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20No%20Interview%20%E2%80%94%20Satin%20Poster%20210gsm%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card">
+        <h3>Mobb Shit — Sticker</h3>
+        <p>Kiss-Cut Sticker · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-MOBB-SHIT-STICKER</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Mobb%20Shit%20%28Sticker%29&body=Order%20reference%3A%20MERCH-MOBB-SHIT-STICKER%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Mobb%20Shit%20%E2%80%94%20Kiss-Cut%20Sticker%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c2">
+        <h3>Mobb Shit — Tee</h3>
+        <p>Unisex Jersey Tee · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-MOBB-SHIT-TEE</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Mobb%20Shit%20%28Tee%29&body=Order%20reference%3A%20MERCH-MOBB-SHIT-TEE%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Mobb%20Shit%20%E2%80%94%20Unisex%20Jersey%20Tee%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c3">
+        <h3>Mobb Shit — Poster</h3>
+        <p>Satin Poster · 210gsm · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-MOBB-SHIT-POSTER</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Mobb%20Shit%20%28Poster%29&body=Order%20reference%3A%20MERCH-MOBB-SHIT-POSTER%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Mobb%20Shit%20%E2%80%94%20Satin%20Poster%20210gsm%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c4">
+        <h3>The Real You — Mug</h3>
+        <p>White Ceramic Mug · 11oz · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-THE-REAL-YOU-MUG</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20The%20Real%20You%20%28Mug%29&body=Order%20reference%3A%20MERCH-THE-REAL-YOU-MUG%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20The%20Real%20You%20%E2%80%94%20White%20Ceramic%20Mug%2011oz%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card">
+        <h3>The Real You — Tee</h3>
+        <p>Unisex Jersey Tee · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-THE-REAL-YOU-TEE</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20The%20Real%20You%20%28Tee%29&body=Order%20reference%3A%20MERCH-THE-REAL-YOU-TEE%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20The%20Real%20You%20%E2%80%94%20Unisex%20Jersey%20Tee%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c2">
+        <h3>The Real You — Poster</h3>
+        <p>Satin Poster · 210gsm · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-THE-REAL-YOU-POSTER</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20The%20Real%20You%20%28Poster%29&body=Order%20reference%3A%20MERCH-THE-REAL-YOU-POSTER%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20The%20Real%20You%20%E2%80%94%20Satin%20Poster%20210gsm%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c3">
+        <h3>For Nothing Freestyle — Sticker</h3>
+        <p>Kiss-Cut Sticker · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-FOR-NOTHING-FREESTYLE-STICKER</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20For%20Nothing%20Freestyle%20%28Sticker%29&body=Order%20reference%3A%20MERCH-FOR-NOTHING-FREESTYLE-STICKER%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20For%20Nothing%20Freestyle%20%E2%80%94%20Kiss-Cut%20Sticker%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c4">
+        <h3>For Nothing Freestyle — Tee</h3>
+        <p>Unisex Jersey Tee · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-FOR-NOTHING-FREESTYLE-TEE</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20For%20Nothing%20Freestyle%20%28Tee%29&body=Order%20reference%3A%20MERCH-FOR-NOTHING-FREESTYLE-TEE%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20For%20Nothing%20Freestyle%20%E2%80%94%20Unisex%20Jersey%20Tee%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card">
+        <h3>For Nothing Freestyle — Poster</h3>
+        <p>Satin Poster · 210gsm · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-FOR-NOTHING-FREESTYLE-POSTER</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20For%20Nothing%20Freestyle%20%28Poster%29&body=Order%20reference%3A%20MERCH-FOR-NOTHING-FREESTYLE-POSTER%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20For%20Nothing%20Freestyle%20%E2%80%94%20Satin%20Poster%20210gsm%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c2">
+        <h3>Hopeless — Canvas</h3>
+        <p>Matte Canvas · Stretched 0.75&Prime; · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-HOPELESS-CANVAS</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Hopeless%20%28Canvas%29&body=Order%20reference%3A%20MERCH-HOPELESS-CANVAS%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Hopeless%20%E2%80%94%20Matte%20Canvas%2C%20Stretched%200.75in%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c3">
+        <h3>Hopeless — Tee</h3>
+        <p>Unisex Jersey Tee · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-HOPELESS-TEE</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Hopeless%20%28Tee%29&body=Order%20reference%3A%20MERCH-HOPELESS-TEE%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Hopeless%20%E2%80%94%20Unisex%20Jersey%20Tee%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c4">
+        <h3>Hopeless — Poster</h3>
+        <p>Satin Poster · 210gsm · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-HOPELESS-POSTER</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Hopeless%20%28Poster%29&body=Order%20reference%3A%20MERCH-HOPELESS-POSTER%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Hopeless%20%E2%80%94%20Satin%20Poster%20210gsm%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card">
+        <h3>Never Seen That — Sticker</h3>
+        <p>Kiss-Cut Sticker · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-NEVER-SEEN-THAT-STICKER</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Never%20Seen%20That%20%28Sticker%29&body=Order%20reference%3A%20MERCH-NEVER-SEEN-THAT-STICKER%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Never%20Seen%20That%20%E2%80%94%20Kiss-Cut%20Sticker%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c2">
+        <h3>Never Seen That — Tee</h3>
+        <p>Unisex Jersey Tee · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-NEVER-SEEN-THAT-TEE</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Never%20Seen%20That%20%28Tee%29&body=Order%20reference%3A%20MERCH-NEVER-SEEN-THAT-TEE%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Never%20Seen%20That%20%E2%80%94%20Unisex%20Jersey%20Tee%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c3">
+        <h3>Never Seen That — Poster</h3>
+        <p>Satin Poster · 210gsm · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-NEVER-SEEN-THAT-POSTER</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Never%20Seen%20That%20%28Poster%29&body=Order%20reference%3A%20MERCH-NEVER-SEEN-THAT-POSTER%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Never%20Seen%20That%20%E2%80%94%20Satin%20Poster%20210gsm%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c4">
+        <h3>Taking Over — Mug</h3>
+        <p>White Ceramic Mug · 11oz · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-TAKING-OVER-MUG</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Taking%20Over%20%28Mug%29&body=Order%20reference%3A%20MERCH-TAKING-OVER-MUG%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Taking%20Over%20%E2%80%94%20White%20Ceramic%20Mug%2011oz%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card">
+        <h3>Taking Over — Tee</h3>
+        <p>Unisex Jersey Tee · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-TAKING-OVER-TEE</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Taking%20Over%20%28Tee%29&body=Order%20reference%3A%20MERCH-TAKING-OVER-TEE%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Taking%20Over%20%E2%80%94%20Unisex%20Jersey%20Tee%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c2">
+        <h3>Taking Over — Poster</h3>
+        <p>Satin Poster · 210gsm · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-TAKING-OVER-POSTER</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Taking%20Over%20%28Poster%29&body=Order%20reference%3A%20MERCH-TAKING-OVER-POSTER%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Taking%20Over%20%E2%80%94%20Satin%20Poster%20210gsm%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c3">
+        <h3>Pain — Canvas</h3>
+        <p>Matte Canvas · Stretched 0.75&Prime; · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-PAIN-CANVAS</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Pain%20%28Canvas%29&body=Order%20reference%3A%20MERCH-PAIN-CANVAS%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Pain%20%E2%80%94%20Matte%20Canvas%2C%20Stretched%200.75in%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c4">
+        <h3>Pain — Tee</h3>
+        <p>Unisex Jersey Tee · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-PAIN-TEE</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Pain%20%28Tee%29&body=Order%20reference%3A%20MERCH-PAIN-TEE%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Pain%20%E2%80%94%20Unisex%20Jersey%20Tee%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card">
+        <h3>Pain — Poster</h3>
+        <p>Satin Poster · 210gsm · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-PAIN-POSTER</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Pain%20%28Poster%29&body=Order%20reference%3A%20MERCH-PAIN-POSTER%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Pain%20%E2%80%94%20Satin%20Poster%20210gsm%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c2">
+        <h3>Full Profit — Mug</h3>
+        <p>White Ceramic Mug · 11oz · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-FULL-PROFIT-MUG</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Full%20Profit%20%28Mug%29&body=Order%20reference%3A%20MERCH-FULL-PROFIT-MUG%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Full%20Profit%20%E2%80%94%20White%20Ceramic%20Mug%2011oz%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c3">
+        <h3>Full Profit — Tee</h3>
+        <p>Unisex Jersey Tee · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-FULL-PROFIT-TEE</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Full%20Profit%20%28Tee%29&body=Order%20reference%3A%20MERCH-FULL-PROFIT-TEE%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Full%20Profit%20%E2%80%94%20Unisex%20Jersey%20Tee%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c4">
+        <h3>Full Profit — Poster</h3>
+        <p>Satin Poster · 210gsm · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-FULL-PROFIT-POSTER</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Full%20Profit%20%28Poster%29&body=Order%20reference%3A%20MERCH-FULL-PROFIT-POSTER%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Full%20Profit%20%E2%80%94%20Satin%20Poster%20210gsm%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card">
+        <h3>Song Cry — Canvas</h3>
+        <p>Matte Canvas · Stretched 0.75&Prime; · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-SONG-CRY-CANVAS</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Song%20Cry%20%28Canvas%29&body=Order%20reference%3A%20MERCH-SONG-CRY-CANVAS%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Song%20Cry%20%E2%80%94%20Matte%20Canvas%2C%20Stretched%200.75in%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c2">
+        <h3>Song Cry — Tee</h3>
+        <p>Unisex Jersey Tee · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-SONG-CRY-TEE</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Song%20Cry%20%28Tee%29&body=Order%20reference%3A%20MERCH-SONG-CRY-TEE%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Song%20Cry%20%E2%80%94%20Unisex%20Jersey%20Tee%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c3">
+        <h3>Song Cry — Poster</h3>
+        <p>Satin Poster · 210gsm · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-SONG-CRY-POSTER</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Song%20Cry%20%28Poster%29&body=Order%20reference%3A%20MERCH-SONG-CRY-POSTER%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Song%20Cry%20%E2%80%94%20Satin%20Poster%20210gsm%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c4">
+        <h3>Free Leef — Sticker</h3>
+        <p>Kiss-Cut Sticker · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-FREE-LEEF-STICKER</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Free%20Leef%20%28Sticker%29&body=Order%20reference%3A%20MERCH-FREE-LEEF-STICKER%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Free%20Leef%20%E2%80%94%20Kiss-Cut%20Sticker%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card">
+        <h3>Free Leef — Tee</h3>
+        <p>Unisex Jersey Tee · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-FREE-LEEF-TEE</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Free%20Leef%20%28Tee%29&body=Order%20reference%3A%20MERCH-FREE-LEEF-TEE%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Free%20Leef%20%E2%80%94%20Unisex%20Jersey%20Tee%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c2">
+        <h3>Free Leef — Poster</h3>
+        <p>Satin Poster · 210gsm · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-FREE-LEEF-POSTER</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Free%20Leef%20%28Poster%29&body=Order%20reference%3A%20MERCH-FREE-LEEF-POSTER%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Free%20Leef%20%E2%80%94%20Satin%20Poster%20210gsm%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c3">
+        <h3>On My Grind — Canvas</h3>
+        <p>Matte Canvas · Stretched 0.75&Prime; · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-ON-MY-GRIND-CANVAS</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20On%20My%20Grind%20%28Canvas%29&body=Order%20reference%3A%20MERCH-ON-MY-GRIND-CANVAS%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20On%20My%20Grind%20%E2%80%94%20Matte%20Canvas%2C%20Stretched%200.75in%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c4">
+        <h3>On My Grind — Tee</h3>
+        <p>Unisex Jersey Tee · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-ON-MY-GRIND-TEE</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20On%20My%20Grind%20%28Tee%29&body=Order%20reference%3A%20MERCH-ON-MY-GRIND-TEE%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20On%20My%20Grind%20%E2%80%94%20Unisex%20Jersey%20Tee%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card">
+        <h3>On My Grind — Poster</h3>
+        <p>Satin Poster · 210gsm · the song's cover art, made to hold.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-ON-MY-GRIND-POSTER</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20On%20My%20Grind%20%28Poster%29&body=Order%20reference%3A%20MERCH-ON-MY-GRIND-POSTER%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20On%20My%20Grind%20%E2%80%94%20Satin%20Poster%20210gsm%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+    </div>
+    <h3 class="subhead">The House Line — 14 Dec 2026</h3>
+    <div class="grid">
+      <div class="card c2">
+        <h3>Disc World — Spiral Notebook</h3>
+        <p>Spiral Notebook, Ruled Line · DISC WORLD's paper door — the Play Line.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-DISC-WORLD-NOTEBOOK</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Disc%20World%20%E2%80%94%20Spiral%20Notebook&body=Order%20reference%3A%20MERCH-DISC-WORLD-NOTEBOOK%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Disc%20World%20%E2%80%94%20Spiral%20Notebook%20%28Ruled%20Line%29%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c3">
+        <h3>Three Faces · One Spirit — Puzzle</h3>
+        <p>Puzzle — 96, 252, 500, or 1000 pieces · the Novelty Line. Name your piece count in the order.</p>
+        <div class="price">$24.99–$27.77</div>
+        <div class="ref">Order ref: <strong>MERCH-THREE-FACES-PUZZLE</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Three%20Faces%20%C2%B7%20One%20Spirit%20%E2%80%94%20Puzzle&body=Order%20reference%3A%20MERCH-THREE-FACES-PUZZLE%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Three%20Faces%20%C2%B7%20One%20Spirit%20%E2%80%94%20Puzzle%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+      </div>
+      <div class="card c4">
+        <h3>Warter Thesis — Water Bottle 20oz</h3>
+        <p>Stainless Steel Water Bottle · 20oz. &ldquo;Warter&rdquo; is the founder's own word — doctrine in the house record.</p>
+        <div class="price">$27.77</div>
+        <div class="ref">Order ref: <strong>MERCH-WARTER-BOTTLE</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Warter%20Thesis%20%E2%80%94%20Water%20Bottle%2020oz&body=Order%20reference%3A%20MERCH-WARTER-BOTTLE%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Warter%20Thesis%20%E2%80%94%20Stainless%20Steel%20Water%20Bottle%2020oz%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/27.77">Pay $27.77 — Cash App, one tap</a>
+      </div>
+      <div class="card">
+        <h3>Small Hawk — Mug 11oz</h3>
+        <p>Mug 11oz · &ldquo;Small Hawk&rdquo; is the name John Richard Hill gave his son.</p>
+        <div class="price">$11.11</div>
+        <div class="ref">Order ref: <strong>MERCH-SMALL-HAWK-MUG</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20Small%20Hawk%20%E2%80%94%20Mug%2011oz&body=Order%20reference%3A%20MERCH-SMALL-HAWK-MUG%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20Small%20Hawk%20%E2%80%94%20Mug%2011oz%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/11.11">Pay $11.11 — Cash App, one tap</a>
+      </div>
+      <div class="card c2">
+        <h3>XLVIIIblocks Block Mark — Acrylic Keychain</h3>
+        <p>Acrylic Keychain · the label's own mark.</p>
+        <div class="price">$14.44</div>
+        <div class="ref">Order ref: <strong>MERCH-BLOCK-MARK-KEYCHAIN</strong> · dated the day you order · put it in your payment note</div>
+        <a class="go" href="mailto:hillchais1@gmail.com?subject=ORDER%20%E2%80%94%20MERCH%20%E2%80%94%20XLVIIIblocks%20Block%20Mark%20%E2%80%94%20Acrylic%20Keychain&body=Order%20reference%3A%20MERCH-BLOCK-MARK-KEYCHAIN%20%C2%B7%20ORDERDATE%0AName%3A%0AProduct%3A%20XLVIIIblocks%20Block%20Mark%20%E2%80%94%20Acrylic%20Keychain%0ASize%20%2F%20variant%3A%0AMailing%20address%3A%0AI%20paid%20via%3A%20Cash%20App%20%2F%20base.eth%20%2F%20other%0APayment%20note%3A%20put%20this%20same%20order%20reference%20in%20your%20payment%20note%20%E2%80%94%20one%20motion%20joins%20your%20order%20and%20your%20payment.">Order by email</a>
+        <a class="tap" href="https://cash.app/$chaisthegreat28/14.44">Pay $14.44 — Cash App, one tap</a>
       </div>
     </div>
   </section>
@@ -281,5 +737,7 @@
   <p class="imprint">XLVIIIblocks est 0/0/0 before genesis</p>
   <p>ScrollVerse Sovereign &middot; SCROLL VERSE LLC &middot; ScrollVerse Sovereign CC BY-NC-SA 4.0</p>
 </footer>
+<div class="paybar"><strong>PAY DIRECT</strong> &middot; Cash App <a href="https://cash.app/$chaisthegreat28">$chaisthegreat28</a> &middot; <a href="https://cash.app/$ChaisHill888">$ChaisHill888</a> &middot; chaisthegreat.base.eth &middot; Intake: <a href="mailto:hillchais1@gmail.com">hillchais1@gmail.com</a> &middot; <a href="mailto:muse-the-great2@muse.ai">muse-the-great2@muse.ai</a> &middot; <a href="#pay">All the rails</a></div>
+<script>(function(){var d=new Date();var s=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");document.querySelectorAll('a[href*="ORDERDATE"]').forEach(function(a){a.href=a.href.split("ORDERDATE").join(s);});})();</script>
 </body>
 </html>
